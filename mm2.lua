@@ -81,7 +81,6 @@ return {
 	},
 	Unique = {
 		"🌟 Corrupt",
-		"🧛 Vampire's Axe",
 	},
 	Vintage = {
 		"🩸 Blood",
